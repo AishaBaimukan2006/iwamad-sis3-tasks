@@ -20,6 +20,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "experiments": {
+  "baseUrl": "/iwamad-sis3-tasks"
+},
+    "plugins": [
+      "expo-router"
+    ]
   }
 }
