@@ -9,6 +9,7 @@ export default function RootLayout() {
         <Stack>
           <Stack.Screen name="index" options={{ title: 'Tasks' }} />
           <Stack.Screen name="new" options={{ title: 'New task', animation: 'slide_from_bottom' }} />
+          <Stack.Screen name="tasks/[id]" options={{ title: 'Task' }} />
         </Stack>
       </TasksProvider>
     </GestureHandlerRootView>
